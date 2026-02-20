@@ -11,12 +11,22 @@ export default function Hero() {
       <p className="mt-4 text-gray-400">
         Frontend Developer • React • Tailwind • JavaScript
       </p>
-      <a
-        href="#projects"
-        className="mt-6 px-6 py-3 bg-blue-600 rounded hover:bg-blue-700"
-      >
-        View Projects
-      </a>
+      <div className="mt-6 flex space-x-4">
+        <a
+          href="#projects"
+          className="px-6 py-3 bg-blue-600 rounded hover:bg-blue-700"
+        >
+          View Projects
+        </a>
+        <a
+          href="/Kunal_mehta_FD.pdf"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="px-6 py-3 bg-blue-600 rounded hover:bg-blue-700"
+        >
+          View Resume
+        </a>
+      </div>
     </section>
   );
 }
